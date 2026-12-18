@@ -1,0 +1,70 @@
+{
+  "exact_summaries": [
+    {
+      "trace": "mlperf41_nvidia_llama2-70b-99_server",
+      "readings": 2460,
+      "cap_w": 3680,
+      "peak_w": 6389.5,
+      "retained_values": 6,
+      "inverter_and_modules": "1x5000VA/1",
+      "required_wh": 1976.0598765432094,
+      "spare_wh": 2119.9401234567904,
+      "capacity_wh_by_charge_w": {
+        "3484.4444444444443": 1976.0598765432094,
+        "4977.777777777777": 1976.0598765432094,
+        "5475.555555555556": 1976.0598765432094,
+        "6968.888888888889": 1976.0598765432094,
+        "9955.555555555555": 1976.0598765432094
+      }
+    },
+    {
+      "trace": "mlperf41_nvidia_llama2-70b-99_offline",
+      "readings": 3060,
+      "cap_w": 3680,
+      "peak_w": 6219.0,
+      "retained_values": 6,
+      "inverter_and_modules": "1x5000VA/1",
+      "required_wh": 2336.7624382716067,
+      "spare_wh": 1759.2375617283933,
+      "capacity_wh_by_charge_w": {
+        "3484.4444444444443": 2336.7624382716067,
+        "4977.777777777777": 2336.7624382716067,
+        "5475.555555555556": 2336.7624382716067,
+        "6968.888888888889": 2336.7624382716067,
+        "9955.555555555555": 2336.7624382716067
+      }
+    },
+    {
+      "trace": "AAU-100percent-IT-total",
+      "readings": 1800,
+      "cap_w": 2300,
+      "peak_w": 3386.9,
+      "retained_values": 7,
+      "inverter_and_modules": "1x3000VA/1",
+      "required_wh": 487.0626851851854,
+      "spare_wh": 3608.9373148148147,
+      "capacity_wh_by_charge_w": {
+        "1742.2222222222222": 487.0626851851854,
+        "3484.4444444444443": 487.0626851851854,
+        "4977.777777777777": 487.0626851851854,
+        "5475.555555555556": 487.0626851851854,
+        "6968.888888888889": 487.0626851851854,
+        "9955.555555555555": 487.0626851851854
+      }
+    }
+  ],
+  "preset_agreements": 65,
+  "preset_cases": 65,
+  "periods_with_undersizing": 12,
+  "max_width_w": 1.7755,
+  "sensitivity_cases": 117,
+  "sensitivity_undersizing": 96,
+  "discharge_65": {
+    "mean_shortfalls": 9,
+    "loss_shortfalls": 1
+  },
+  "discharge_100": {
+    "mean_shortfalls": 36,
+    "loss_shortfalls": 24
+  }
+}

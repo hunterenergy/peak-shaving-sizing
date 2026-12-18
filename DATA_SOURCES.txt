@@ -1,0 +1,33 @@
+Data sources and processing
+
+Aalborg
+Simon Pommerencke Melgaard, Thomas Juul, Jesper Ellerbæk Nielsen and Rasmus Lund Jensen.
+A Danish high-resolution dataset for a server room: airflow, air temperature and power measurements, version 5.
+https://doi.org/10.5281/zenodo.21262042
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+The DC7 archive contains the first 1,800 synchronized power samples at each CPU load.
+DC8 retains timestamps and the sum of the three rack power channels from the complete file.
+A timestamp step other than one second starts a new segment. No gaps were filled.
+The NPZ metadata records the original file checksum and transformation.
+
+SweetSpot
+Hiari Pizzini Cavagna, Andrea Proia, Giacomo Madella, Giovanni B. Esposito,
+Francesco Antici, Daniele Cesarini, Zeynep Kiziltan and Andrea Bartolini.
+SweetSpot Dataset: Energy and Performance Traces of LLM Inference Across Input and Output Lengths.
+https://doi.org/10.5281/zenodo.18714476
+Study https://doi.org/10.1145/3777884.3797011
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+DC6 contains GPU power samples from three runs. The archive manifest identifies
+the original files, row ranges and sampling intervals.
+
+MLPerf Inference
+MLCommons, v4.1 NVIDIA H200 and v5.1 Lenovo B200, Closed division.
+https://github.com/mlcommons/inference_results_v4.1/tree/198fc46799b3328b36ee4bcbdebfa2db5a8e6183/closed/NVIDIA/results
+https://github.com/mlcommons/inference_results_v5.1/tree/5ea4f62ef62536e6bf4d78a9b440fb9035ddfb4a/closed/Lenovo/results
+Apache License 2.0. See Apache-2.0.txt for the license covering these source data.
+The DC6 and DC7 archives contain aggregate AC power in the LoadGen windows.
+Selected full logs were reduced to timestamps and watts for the extended replays.
+DC6 and DC7 use complete groups of 60 samples. DC8 also checks the longer logs.
+Each ZIP includes a manifest with source paths and processing details.
+MLPerf is a registered trademark of MLCommons Association. The storage simulations
+are independent of MLCommons.
