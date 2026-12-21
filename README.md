@@ -17,6 +17,25 @@ python reproduce.py
 
 Start with `results/summary.json`. The measured peak and five or six capacity values reproduce the inverter and module count in all three tests. In Aalborg, all methods agree in the 65 tests at preset caps. Scanning the gaps between feasibility thresholds reveals undersizing in 12 of 13 periods.
 
+## Reproduce Figures 2–4
+
+[redraw_figures.py](redraw_figures.py) reads the CSV and JSON files included in `results/`. You can plot all three figures without rerunning the experiments. From the repository root, use Python 3.13 and run
+
+```sh
+python -m pip install numpy==2.3.5 matplotlib==3.10.6
+python redraw_figures.py
+```
+
+Each figure is saved in `figures/` as a vector PDF and a 600 dpi PNG, for example `Figure_2_redrawn.pdf`. Install Times New Roman to match the original lettering. Otherwise the script uses STIXGeneral.
+
+| Figure | Run just this figure | Inputs in `results/` |
+| --- | --- | --- |
+| 2 · Battery undersizing across Aalborg periods | `python redraw_figures.py --figures 2` | `periods.csv` |
+| 3 · Continuous discharge at a 2.30 kW cap | `python redraw_figures.py --figures 3` | `full_traces.json` |
+| 4 · Discharge limits across 36 paired cases | `python redraw_figures.py --figures 4` | `discharge_65.json`, `discharge_100.json` |
+
+After `python reproduce.py`, run the same plotting commands to use the refreshed results. If you ran individual experiments below, add `--from-runs` to read their outputs directly. Figure 2 needs DC9, Figure 3 needs DC8 and Figure 4 needs both DC6 runs. For example, `python redraw_figures.py --figures 4 --from-runs` plots the two DC6 runs.
+
 ## Run individual experiments
 
 Use a clean copy and run the commands from the repository root. **DC6, DC7 and DC8 can run independently. Run DC8 → DC9 → DC10 in order** for the Aalborg sensitivity analysis. DC5 supplies shared functions.
